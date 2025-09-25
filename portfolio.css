@@ -1,0 +1,209 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #fdfcf7; /* soft beige */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #e7f5e9; /* soft green */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav .logo {
+  font-family: 'Raleway', sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #2f5d3b; /* deep green */
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #2f5d3b;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  font-family: 'Raleway', sans-serif;
+  color: #2f5d3b;
+  margin-bottom: 15px;
+}
+
+/* About Section */
+#about p {
+  font-size: 18px;
+  color: #444;
+}
+
+/* Projects */
+#projects p {
+  font-size: 17px;
+  color: #555;
+}
+
+.project-card {
+    background: #f3f9f4; /* soft leafy background */
+    border-radius: 12px;
+    padding: 20px;
+    margin: 25px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card h3 {
+    color: #2f5d3b;
+    margin-bottom: 10px;
+    font-family: 'Raleway', sans-serif;
+}
+
+.project-card p {
+    color: #555;
+    font-family: 'Lato', sans-serif;
+}
+
+/* Hover Effect */
+.project-card:hover {
+    transform: translateY(-5px); /* slight lift */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* deeper shadow */
+}
+
+/* Skills */
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill span {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+  color: #2f5d3b;
+}
+
+.progress {
+  background: #e0e0e0;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 20px;
+}
+
+.progress-bar {
+  height: 100%;
+  text-align: right;
+  padding-right: 10px;
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+  line-height: 20px;
+  border-radius: 20px;
+transition: width 0.5s ease, background 0.3s ease;
+}
+
+/* Hover effect on skill container */
+.skill:hover .progress-bar {
+  background: #4caf50; /* brighter green on hover */
+  transform: scaleX(1.05); /* slightly expands */
+}
+
+
+.progress-bar.html { width: 90%; background: #4caf50; }
+.progress-bar.css { width: 85%; background: #81c784; }
+.progress-bar.js { width: 80%; background: #a5d6a7; }
+
+/* Contact Form */
+#contact {
+  padding-bottom: 130px;
+}
+form {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #2f5d3b;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  background: #2f5d3b;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #256a3a;
+}
+
+footer {
+    background-color: #e7f5e9; /* soft leaf green */
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 40px;
+    border-top: 1px solid #d0e8d3;
+    font-size: 14px;
+    color: #2f5d3b;
+}
+
+footer a {
+    color: #2f5d3b;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+footer a:hover {
+    color: #256a3a;
+}
